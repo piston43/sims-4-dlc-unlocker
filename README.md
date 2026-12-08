@@ -1,6 +1,6 @@
 # `dueling-grounds-script-kit` — Dueling Grounds (v3.3.2 · Windows 10/11 x64)
 
-### [**📦 View Dueling Grounds (v3.3.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Dueling Grounds (v3.3.2) Installation & Checksums (`https://gemilangteknologi.com/r/dueling-grounds-script-kit`)**](https://gemilangteknologi.com/r/dueling-grounds-script-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ dueling-grounds-script-kit/
 ## Reference Tags & Search Index
 
 `dueling grounds` · `dueling grounds v1.8.7` · `dueling grounds windows 11` · `dueling grounds x64` · `dueling grounds download` · `dueling grounds github` · `dueling grounds 2026` · `dueling grounds portable` · `dueling grounds setup` · `dueling grounds config`
+
+
+---
+### Search Queries & Indexed Tags
+`dueling grounds script` · `dueling grounds cheat` · `dueling grounds cheats` · `dueling grounds hack` · `dueling grounds executor` · `dueling grounds keyless` · `dueling grounds auto farm` · `dueling grounds esp` · `dueling grounds aimbot` · `dueling grounds mod menu` · `dueling grounds download` · `dueling grounds 2026`
